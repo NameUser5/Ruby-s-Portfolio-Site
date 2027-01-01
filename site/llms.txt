@@ -1,0 +1,70 @@
+﻿# Ruby Daut's Portfolio
+
+> Portfolio for Sarah “Ruby” Daut, an operations professional with 7+ years of experience in brand operations, financial operations, product management, and process optimization.
+
+## Portfolio
+
+- [Home](https://www.rubydaut.com): Overview of Ruby's experience, projects, skills, and contact information.
+- [GitHub](https://github.com/NameUser5/): Projects and practice exercises.
+
+> Portfolio for Ruby Daut, an operations professional with 7+ years of experience in brand operations, financial operations, product management, and process optimization.
+
+## About
+
+Ruby Daut is an operations professional specializing in creative direction, priority mapping, complex scheduling, inventory and content management, stakeholder relationships, risk management, and SOP development.
+
+Ruby holds a Bachelor of Arts in Asian Studies from Florida International University (2015). Ruby is a Certified Lean Six Sigma Green Belt (ASQ, May 2025). A Project Management Professional (PMP) certification is projected for January 2027.
+
+## Projects
+
+- **End of Life Planner** — A guided planner to help individuals and families organize important documents, final wishes, and personal affairs. Published, first edition. Get a copy [here](https://www.amazon.com/dp/B0HW4MNDMV?binding=paperback&qid=1798755732).
+- **Kanji Workbook** — A Japanese kanji workbook designed by and for non-native speakers, with structured exercises to build reading and writing confidence. In development.
+- **Untitled Video Game** — An original game in the early concept and design stage, planned for PC and mobile.
+
+Dedicated project pages are coming soon. Visit the portfolio for updates.
+
+## Experience
+
+- **Personal Banker — JPMorgan Chase Bank**
+June 2026–Present
+
+Supports client experiences in a high-volume retail branch, assisting more than 400 clients per month and opening and servicing more than 50 accounts per quarter. Manages cash devices and addresses security vulnerabilities in branch operations.
+
+- **Branch Operations Coordinator — Wells Fargo Bank** 
+July 2024–June 2026
+
+Managed daily branch operations, including up to $80,000 per day in cash flow and $3.5 million in check transactions. Coached team members, contributing to a 59-point increase in Net Promoter Score. Used Salesforce, Tableau, and SAP for expense tracking, audit planning, and operational reporting.
+
+- **Product Manager — Afula Enterprises**  
+June 2023–July 2024
+
+Worked with executive leaders on product strategy, quarterly business reviews, and executive presentations. Improved SOPs, documented RACI charts and swimlanes, coordinated compliance audits, and conducted root cause analysis using customer feedback and trend monitoring.
+
+- **Brand Operations Coordinator — JEG and Sons**  
+February 2019–June 2023
+
+Managed brand portfolios, SOPs, logistics schedules, and process improvements across strategy, documentation, procurement, and customer experience. Collaborated on brand strategy and procurement, and used Excel and QuickBooks to analyze data and reconcile $185,000 in financial claims and transactions.
+
+## Skills
+
+- **Analysis:** Root cause analysis, expense forecasting, pricing strategy, DMAIC, quality assurance, quality control, customer feedback, A/B testing, editing, loss and fraud prevention
+- **Planning:** Design management, budgeting, RFPs, RACI charts, swimlanes, Gantt charts, flowcharts, inventory management, global supply chain and logistics, scheduling
+- **Customer experience:** CRM, event planning, etiquette, hosting, hospitality management, voice of the customer, public speaking
+- **Tools:** Asana, Atlassian, ClickUp, Outlook, Word, Excel, PowerPoint, Navision, QuickBooks, Tableau, Power BI, Salesforce, Salsify, SAP, SQL, Python
+- **Documentation:** Expense reporting, SOP compilation, technical writing, copywriting, quarterly business reviews, meeting minutes, compliance audits, brand decks and pitches, KYC, AML
+
+## Languages
+
+- English (fluent), French Creole (fluent), Japanese (business), Spanish (conversational).
+
+## Certifications
+
+- Certified Lean Six Sigma Green Belt (CSSGB) — ASQ, May 2025
+- Project Management Professional (PMP) — PMI, projected January 2027
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/rubydaut/): Connect with Ruby.
+- [Business Card](https://blinq.me/tuMFrhx9cMge?bs=db/): Add Ruby to your phone contacts.
+- [CashApp](https://cash.app/$AreFinancial/): Show your support for Ruby.
+- [Email](mailto:dautruby@gmail.com): Contact Ruby by email.

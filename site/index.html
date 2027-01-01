@@ -1,0 +1,877 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>🍒 Ruby Daut - Business Analyst & Product Manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Crect width='10' height='50' fill='%23F297B1'/%3E%3Crect x='10' width='10' height='50' fill='%23D62050'/%3E%3Crect x='20' width='10' height='50' fill='%23B01F47'/%3E%3Crect x='30' width='10' height='50' fill='%23851C39'/%3E%3Crect x='40' width='10' height='50' fill='%236A1C30'/%3E%3C/svg%3E" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ruby Daut",
+  "givenName": "Sarah",
+  "alternateName": "Ruby",
+  "familyName": "Daut",  
+  "url": "https://www.rubydaut.com",
+  "sameAs": [
+    "https://www.linkedin.com/in/rubydaut/",
+    "https://blinq.me/tuMFrhx9cMge?bs=db/",
+	"https://github.com/NameUser5/",
+	"https://cash.app/$AreFinancial/"
+  ],
+  "image": "https://blinq.me/cdn-cgi/image/width=880,quality=80,format=auto/https://firebasestorage.googleapis.com/v0/b/blinkapp-684c1.appspot.com/o/user%2F1ARVDDWc1BdnH6HixKKJE0ogikN2%2Fcard%2FtuMFrhx9cMge%2Fprofile-picture%2Ff6cdf03f-3888-4d99-a898-27f12837a5e2?alt=media&token=604aaa6d-34b3-4c45-b03e-e052caf7683d",
+
+  "email": "mailto:dautruby@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Atlanta",
+    "addressRegion": "GA",
+    "postalCode": "30303",
+    "addressCountry": "US"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Florida International University"
+  },
+  "jobTitle": [
+    "Product Manager",
+	"Product Owner",
+    "Project Manager",
+	"Brand Manager",
+	"Logistics Manager",
+    "Business Analyst",
+	"Process Analyst",
+	"Operations Analyst",
+	"Financial Analyst"
+  ],
+  "colleague": [
+    "https://www.linkedin.com/in/derecalwashington1/",
+    "https://www.linkedin.com/in/mitraolatayo/",
+    "https://www.linkedin.com/in/datogooding/",
+    "https://www.linkedin.com/in/martin-francis-a25b1aa0/",
+	"https://www.linkedin.com/in/daniel-dorestant-201b155a",
+	"https://www.linkedin.com/in/calixtevii"
+  ],
+  "knowsLanguage": [
+	"en",
+	"ja",
+	"fr",
+	"ht",
+	"es"
+  ],
+  "hasCertification": [
+    {
+	"@type": "Certification",
+	"name": "Lean Six Sigma Green Belt",
+	"description": "A Certified Lean Six Sigma Green Belt understands problem-solving techniques with an emphasis on the DMAIC model and can contribute to defined Six Sigma projects. Lean Six Sigma is a process improvement method that uses a collaborative team effort to improve performance by systematically removing operational waste and reducing process variation. It combines the many tools and techniques that form the tool box of Lean Management and Six Sigma to increase the velocity of value creation in business processes.",
+	"issuedBy": {
+	  "@type": "Organization",
+	  "name": "American Society for Quality (ASQ)"
+	}
+  },
+  {
+	"@type": "Certification",
+	"name": "Project Management Professional (PMP)",
+	"validFrom": "January 30, 2027",
+	"description": "A Project Management Professional (PMP) represents a globally recognized standard for leading complex initiatives. PMP-certified professionals are trained to manage cross-functional work, control risk at scale, and connect execution directly to business strategy. As organizations adopt AI, automation, and distributed operating models, this role has become even more strategic.",
+	"issuedBy": {
+	  "@type": "Organization",
+	  "name": "Project Management Institute (PMI)"
+	}
+   }
+  ]
+}
+</script>
+
+<style>
+  :root {
+    --c0: #FFC0D1;
+    --c1: #F297B1;
+    --c2: #D62050;
+    --c3: #B01F47;
+    --c4: #851C39;
+    --c5: #6A1C30;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    --collapse-time: 0.7s;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body { height: 100%; }
+
+  body {
+    font-family: "Montserrat", system-ui, -apple-system, sans-serif;
+    background: var(--c5);
+    color: #fff;
+    overflow: hidden;
+  }
+
+  /* ===== Stripe layout ===== */
+  .stripes {
+    display: flex;
+    height: 100dvh;
+    width: 100%;
+  }
+
+  .stripe {
+    position: relative;
+    flex: 1 1 0%;
+    min-width: 0;
+    overflow: hidden;
+    cursor: pointer;
+    transition: flex-grow var(--collapse-time) var(--ease), filter 0.4s ease;
+  }
+
+  /* Hover feedback without resizing neighboring stripes. */
+  .stripe:hover:not(.active) { filter: brightness(1.12); }
+
+/* Shimmer on hover */
+.stripe:hover:not(.active)::after {
+  opacity: 1;
+  background: linear-gradient(
+    90deg,
+    transparent 35%,
+    rgba(255, 255, 255, 0.15) 50%,
+    transparent 70%
+  );
+  background-size: 310% 100%;
+  animation: shimmer 3.8s linear infinite;
+}
+  
+  .stripe.active {
+    flex-grow: 7;
+    cursor: default;
+  }
+
+  .stripe:nth-child(1) { background: var(--c0); color: #8a123f; }
+  .stripe:nth-child(2) { background: var(--c1); color: #5a0d24; }
+  .stripe:nth-child(3) { background: var(--c2); }
+  .stripe:nth-child(4) { background: var(--c3); }
+  .stripe:nth-child(5) { background: var(--c4); }
+  .stripe:nth-child(6) { background: var(--c5); }
+
+  /* Subtle idle shimmer on the active panel */
+  .stripe::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(135deg, transparent 30%, rgba(255,255,255,0.07) 50%, transparent 70%);
+    background-size: 300% 100%;
+    background-position: 120% 0;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+  }
+  .stripe.active::after {
+    opacity: 1;
+    animation: shimmer 6s linear infinite alternate;
+  }
+  @keyframes shimmer {
+    from { background-position: 120% 0; }
+    to   { background-position: -130% 0; }
+  }
+
+  /* ===== Collapsed label ===== */
+  .stripe-label {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    writing-mode: vertical-rl;
+    white-space: nowrap;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    opacity: 1;
+    transition: opacity 0.35s ease;
+    user-select: none;
+    display: flex;
+    align-items: center;
+    gap: 1.4rem;
+  }
+  .stripe-label .num {
+    font-size: 0.75rem;
+    font-weight: 400;
+    opacity: 0.75;
+    letter-spacing: 0.2em;
+  }
+  .stripe.active .stripe-label { opacity: 0; pointer-events: none; }
+
+  /* ===== Expanded content ===== */
+  .stripe-content {
+    position: absolute;
+    inset: 0;
+    padding: clamp(2rem, 6vw, 5.5rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 1.2rem;
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.45s ease 0.15s, transform 0.55s var(--ease) 0.15s;
+    pointer-events: none;
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior-y: contain;
+    min-height: 0;
+    max-width: 60rem;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255,255,255,0.45) transparent;
+  }
+  .stripe.active .stripe-content {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  /* Keep the short Home introduction vertically centered. */
+  .stripe[data-index="0"].active .stripe-content {
+    justify-content: center;
+  }
+
+  /* Keep long text and labels inside the available panel width. */
+  .stripe-content p,
+  .stripe-content h1,
+  .stripe-content h2,
+  .stripe-content h3,
+  .chip {
+    overflow-wrap: anywhere;
+  }
+
+  .stripe-content h1 {
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .stripe-content h2 {
+    font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  .stripe-content p, .stripe-content li {
+    font-size: clamp(0.95rem, 1.4vw, 1.1rem);
+    line-height: 1.7;
+    max-width: 34rem;
+    opacity: 0.92;
+  }
+
+  .kicker {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    opacity: 0.7;
+  }
+
+  /* ===== Home panel ===== */
+  .logo-svg {
+    width: clamp(90px, 12vw, 150px);
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 18px 45px rgba(60, 5, 25, 0.45);
+    margin-bottom: 0.8rem;
+  }
+  .home-tagline {
+    font-size: clamp(1rem, 1.6vw, 1.25rem);
+    opacity: 0.9;
+    max-width: 30rem;
+  }
+  .home-hint {
+    margin-top: 1.2rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    opacity: 0.6;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .home-hint .arrow { animation: nudge 1.8s ease-in-out infinite; display: inline-block; }
+  @keyframes nudge {
+    0%, 100% { transform: translateX(0); }
+    50% { transform: translateX(6px); }
+  }
+
+  /* ===== Projects ===== */
+  .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    max-width: 46rem;
+  }
+  .project-card {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 12px;
+    padding: 1.1rem 1.2rem;
+    transition: transform 0.3s var(--ease), background 0.3s ease;
+  }
+  .project-card:hover {
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, 0.16);
+  }
+  .project-card h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
+
+  /* The description is also the clickable project link. */
+  .project-description {
+    position: relative;
+    display: block;
+    min-height: 132px;
+    overflow: hidden;
+    border-radius: 8px;
+    color: inherit;
+    text-decoration: none;
+    font-size: 0.88rem;
+    line-height: 1.55;
+    opacity: 0.9;
+    isolation: isolate;
+  }
+  .project-description .description-text {
+    display: block;
+    transition: opacity 0.25s ease;
+  }
+  .project-description .description-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+    opacity: 0;
+    transform: scale(1.04);
+    transition: opacity 0.3s ease, transform 0.45s ease;
+    z-index: -1;
+  }
+  .project-description .project-link-hint {
+    position: absolute;
+    right: 0.45rem;
+    bottom: 0.4rem;
+    padding: 0.18rem 0.45rem;
+    border-radius: 999px;
+    background: rgba(12, 12, 22, 0.78);
+    color: #fff;
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
+    opacity: 0;
+    transform: translateY(4px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+    pointer-events: none;
+  }
+  .project-description:hover .project-link-hint,
+  .project-description:focus-visible .project-link-hint {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .project-description:hover .description-text,
+  .project-description:focus-visible .description-text {
+    opacity: 0;
+  }
+  .project-description:hover .description-image,
+  .project-description:focus-visible .description-image {
+    opacity: 1;
+    transform: scale(1);
+  }
+  .project-description:focus-visible {
+    outline: 2px solid rgba(255, 255, 255, 0.85);
+    outline-offset: 3px;
+  }
+
+  .project-card .stack {
+    margin-top: 0.7rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.65;
+  }
+
+  /* ===== Skills ===== */
+  .skill-group { margin-bottom: 1.4rem; }
+  .skill-group h3 {
+    font-size: 0.8rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    opacity: 0.7;
+    margin-bottom: 0.6rem;
+  }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.5rem; max-width: 40rem; }
+  .chip {
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    font-size: 0.85rem;
+    background: rgba(255, 255, 255, 0.08);
+    transition: background 0.25s ease, transform 0.25s var(--ease);
+  }
+  .chip:hover { background: rgba(255, 255, 255, 0.2); transform: translateY(-2px); }
+
+  /* ===== Work ===== */
+  .work-item {
+    border-left: 3px solid rgba(255, 255, 255, 0.4);
+    padding-left: 1.1rem;
+    margin-bottom: 1.4rem;
+    max-width: 34rem;
+  }
+  .work-item h3 { font-size: 1.1rem; }
+  .work-item .work-meta {
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.65;
+    margin: 0.2rem 0 0.45rem;
+  }
+
+  .impact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 0.8rem;
+    max-width: 40rem;
+  }
+  .impact-card {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 12px;
+    padding: 0.9rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  .impact-card strong { font-size: 1.3rem; }
+  .impact-card span { font-size: 0.8rem; opacity: 0.8; line-height: 1.4; }
+
+  /* ===== Contact ===== */
+  .contact-links { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 0.6rem; }
+  .contact-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.7rem 1.4rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: inherit;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background 0.25s ease, transform 0.25s var(--ease);
+  }
+  .contact-links a:hover { background: rgba(255, 255, 255, 0.25); transform: translateY(-2px); }
+
+  /* ===== Avatar and triple-click access message ===== */
+  .avatar-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    width: fit-content;
+    margin-bottom: 0.6rem;
+  }
+
+  .avatar {
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    flex: 0 0 48px;
+    overflow: hidden;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .avatar:hover,
+  .avatar:focus-visible {
+    border-color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.16);
+  }
+
+  .avatar:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 4px;
+  }
+
+  .avatar img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+
+  .access-message {
+    display: inline-block;
+    padding: 0.42rem 0.65rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 6px;
+    background: rgba(40, 12, 25, 0.72);
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(-5px);
+    pointer-events: none;
+    transition: opacity 0.35s ease, transform 0.35s ease,
+                visibility 0s linear 0.35s;
+  }
+
+  .access-message.is-visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+    transition: opacity 0.35s ease, transform 0.35s ease,
+                visibility 0s;
+  }
+
+  /* ===== Mobile: stripes become horizontal rows ===== */
+  @media (max-width: 760px) {
+    body {
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+
+    .stripes {
+      flex-direction: column;
+      height: auto;
+      min-height: 100dvh;
+    }
+
+    .stripe {
+      flex: none;
+      min-height: 68px;
+      transition: min-height var(--collapse-time) var(--ease);
+    }
+
+    .stripe.active {
+      min-height: 75vh;
+    }
+
+    .stripe-label {
+      writing-mode: horizontal-tb;
+      letter-spacing: 0.25em;
+      font-size: 0.95rem;
+    }
+
+    .stripe-content {
+      position: absolute;
+      inset: 0;
+      justify-content: flex-start;
+      padding: 2rem 1.4rem 3rem;
+    }
+
+    /* On mobile, let the active stripe grow with its content so the page
+       itself scrolls instead of trapping long sections in a short panel. */
+    .stripe.active .stripe-content {
+      position: relative;
+      inset: auto;
+      overflow: visible;
+      max-width: none;
+      min-height: 75vh;
+    }
+
+    .stripe[data-index="0"].active .stripe-content {
+      justify-content: center;
+    }
+
+    .projects {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* Reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    * { transition-duration: 0.01ms !important; animation: none !important; }
+  }
+  
+  </style>
+</head>
+<body>
+  <main class="stripes" id="stripes">
+
+    <!-- 1 · HOME -->
+    <section class="stripe active" data-index="0" role="button" tabindex="0" aria-expanded="true" aria-label="Home">
+      <span class="stripe-label"><span class="num">01</span> Home</span>
+      <div class="stripe-content" onclick="event.stopPropagation()">
+        <svg class="logo-svg" viewBox="0 0 50 25" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ruby D. logo">
+          <rect width="10" height="75" fill="#F297B1"/>
+          <rect x="10" width="10" height="75" fill="#D62050"/>
+          <rect x="20" width="10" height="75" fill="#B01F47"/>
+          <rect x="30" width="10" height="75" fill="#851C39"/>
+          <rect x="40" width="10" height="75" fill="#6A1C30"/>
+        </svg>
+        <p class="kicker">Portfolio</p>
+        <h1>Ruby Daut</h1>
+        <p class="home-tagline">Operations professional with 7+ years of experience in brand operations, financial operations, product management, and process optimization.</p>
+        <p class="home-hint">Learn More <span class="arrow">&#8594;</span></p>
+      </div>
+    </section>
+
+    <!-- 2 · ABOUT -->
+    <section class="stripe" data-index="1" role="button" tabindex="0" aria-expanded="false" aria-label="About">
+      <span class="stripe-label"><span class="num">02</span> About</span>
+      <div class="stripe-content" onclick="event.stopPropagation()">
+        <p class="kicker">About</p>
+        <h2>Hello, I'm Ruby.</h2>
+        <p>I'm an operations professional with 7+ years of experience in brand operations, financial operations, product management, and process optimization. I specialize in creative direction, priority mapping, complex scheduling, inventory and content management, stakeholder relationships, risk management, and SOP development.</p>
+        <p>I hold a Bachelor of Arts in Asian Studies from Florida International University (2015). I'm a <strong>Certified Lean Six Sigma Green Belt</strong> (ASQ, May 2025), with my <strong>Project Management Professional</strong> (PMP) certification projected for January 2027.</p>
+        <div class="avatar-wrap">
+          <button class="avatar" id="secretAvatar" type="button"
+                  aria-label="Profile avatar :)">
+            <img
+              src="https://blinq.me/cdn-cgi/image/width=880,quality=80,format=auto/https://firebasestorage.googleapis.com/v0/b/blinkapp-684c1.appspot.com/o/user%2F1ARVDDWc1BdnH6HixKKJE0ogikN2%2Fcard%2FtuMFrhx9cMge%2Fprofile-picture%2Ff6cdf03f-3888-4d99-a898-27f12837a5e2?alt=media&token=604aaa6d-34b3-4c45-b03e-e052caf7683d"
+              alt=""
+              loading="lazy"
+            />
+          </button>
+          <span class="access-message" id="accessMessage"
+                role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · PROJECTS -->
+    <section class="stripe" data-index="2" role="button" tabindex="0" aria-expanded="false" aria-label="Projects">
+      <span class="stripe-label"><span class="num">03</span> Projects</span>
+      <div class="stripe-content" onclick="event.stopPropagation()">
+        <p class="kicker">Projects</p>
+        <h2>I'm working on...</h2>
+        <div class="projects">
+          <div class="project-card">
+            <h3>End of Life Planner</h3>
+            <a class="project-description" href="https://www.amazon.com/dp/B0HW4MNDMV?binding=paperback&qid=1798755732" target="_blank" rel="noopener noreferrer"
+               aria-label="End of Life Planner: Amazon listing">
+              <span class="description-text">A guided planner that helps individuals and families organize important documents, final wishes, and personal affairs with clarity and peace of mind.</span>
+              <img class="description-image" src="https://iili.io/oBA6oBe.md.png" alt="Avatar placeholder image for End of Life Planner project" loading="lazy" />
+              <span class="project-link-hint">View project ↗</span>
+            </a>
+            <div class="stack">Published (1st ed.)</div>
+          </div>
+          <div class="project-card">
+            <h3>Kanji Workbook</h3>
+            <a class="project-description" href="https://www.linkedin.com/in/ruby-d-profile/" target="_blank" rel="noopener noreferrer"
+               aria-label="Kanji Workbook: Link TBA">
+              <span class="description-text">A Japanese kanji workbook designed both by and for non-native speakers, building reading and writing confidence through structured, iterative, practical exercises.</span>
+              <img class="description-image" src="https://iili.io/oB7wOlV.png" alt="Avatar placeholder image for Kanji Workbook project" loading="lazy" />
+              <span class="project-link-hint">View project ↗</span>
+            </a>
+            <div class="stack">In development</div>
+          </div>
+          <div class="project-card">
+            <h3>Untitled Video Game</h3>
+            <a class="project-description" href="https://www.linkedin.com/in/ruby-d-profile/" target="_blank" rel="noopener noreferrer"
+               aria-label="Untitled Video Game: Link TBA">
+              <span class="description-text">An original video game project, currently in the early concept and design stage. Planned for release on both PC and mobile. More to come!</span>
+              <img class="description-image" src="https://iili.io/oB5ouDv.png" alt="Avatar placeholder image for Untitled Video Game project" loading="lazy" />
+              <span class="project-link-hint">View project ↗</span>
+            </a>
+            <div class="stack">Concept phase</div>
+          </div>
+		  <div class="project-card">
+			<h3>Check back for updates.</h3>
+              <p class="description-text">More details and dedicated project pages coming soon. For inquiries, head to my Contact page.</p><span class="arrow">&#8594;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · WORK -->
+    <section class="stripe" data-index="3" role="button" tabindex="0" aria-expanded="false" aria-label="Work">
+      <span class="stripe-label"><span class="num">04</span> Work</span>
+      <div class="stripe-content" onclick="event.stopPropagation()">
+        <p class="kicker">Work</p>
+        <h2>My Experience</h2>
+		<div class="impact-grid">
+          <div class="impact-card"><strong>$185K</strong><span>recovered in losses in one year</span></div>
+		  <div class="impact-card"><strong>$80k+</strong><span>cash flow managed per day</span></div>
+          <div class="impact-card"><strong>+59 pts</strong><span>branch Net Promoter Score</span></div>
+          <div class="impact-card"><strong>+71%</strong><span>department productivity via SOPs</span></div>
+          <div class="impact-card"><strong>15+</strong><span>team members led across 4 depts.</span></div>
+		  <div class="impact-card"><strong>1k+</strong><span>SKUs managed simultaneously</span></div>
+        </div>
+        <div class="work-item">
+          <h3>Personal Banker</h3>
+          <p class="work-meta">JPMorgan Chase Bank · Jun 2026 – Present</p>
+          <p>Fostering exceptional client experiences in a high-volume retail branch, assisting 400+ clients per month; opening and servicing 50+ accounts per quarter; and managing high-volume cash devices while resolving security vulnerabilities behind the teller line and on the platform.</p>
+        </div>
+        <div class="work-item">
+          <h3>Branch Operations Coordinator</h3>
+          <p class="work-meta">Wells Fargo Bank · Jul 2024 – Jun 2026</p>
+          <p>Managed daily branch operations, handling up to $80K per day in cash flow and $3.5M in check transactions. Coached team members on best practices, increasing Net Promoter Score by 59 points, and used Salesforce, Tableau, and SAP to track expenses, plan audits, and report on operational updates.</p>
+        </div>
+        <div class="work-item">
+          <h3>Product Manager</h3>
+          <p class="work-meta">Afula Enterprises · Jun 2023 – Jul 2024</p>
+          <p>Partnered directly with the CEO, COO, and CPO to align product strategy with business agendas, organize QBRs, and create executive presentations. Optimized SOPs, documented RACI charts and swimlanes, coordinated compliance audits, and conducted RCCA analysis with customer feedback and trend monitoring.</p>
+        </div>
+        <div class="work-item">
+          <h3>Brand Operations Coordinator</h3>
+          <p class="work-meta">JEG and Sons · Feb 2019 – Jun 2023</p>
+          <p>Managed brand portfolios and SOPs, monitored complex logistics schedules, and implemented process improvements across strategy, documentation, procurement, and customer experience. Collaborated with the CMO and CFO on brand strategy and procurement, and analyzed data in Excel and QuickBooks, reconciling $185K in financial losses.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · SKILLS -->
+    <section class="stripe" data-index="4" role="button" tabindex="0" aria-expanded="false" aria-label="Skills">
+      <span class="stripe-label"><span class="num">05</span> Skills</span>
+      <div class="stripe-content" onclick="event.stopPropagation()">
+        <p class="kicker">Skills</p>
+        <h2>What I'm Great At</h2>
+        <div class="skill-group">
+          <h3>Analysis</h3>
+          <div class="chips">
+            <span class="chip">Root Cause Analysis</span><span class="chip">Expense Forecasts</span><span class="chip">Pricing Strategy</span><span class="chip">DMAIC</span><span class="chip">QAQC</span><span class="chip">Customer Feedback</span><span class="chip">A/B Testing</span><span class="chip">Editing</span><span class="chip">Loss &amp; Fraud Prevention</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Planning</h3>
+          <div class="chips">
+            <span class="chip">Design Management</span><span class="chip">Budgeting</span><span class="chip">RFP</span><span class="chip">RACI Charts</span><span class="chip">Swimlanes</span><span class="chip">Gantt Charts</span><span class="chip">Flowcharts</span><span class="chip">Iventory Management</span><span class="chip">Global Supply Chain &amp; Logistics</span><span class="chip">Scheduling</span>
+          </div>
+        </div>
+		 <div class="skill-group">
+          <h3>Customer Experience</h3>
+          <div class="chips">
+            <span class="chip">CRM</span><span class="chip">Event Planning</span><span class="chip">Etiquette</span><span class="chip">Hosting</span><span class="chip">Hospitality Management</span><span class="chip">Voice of the Customer</span><span class="chip">Public Speaking</span>
+          </div>
+        </div>
+		<div class="skill-group">
+          <h3>Documentation</h3>
+          <div class="chips">
+            <span class="chip">Expense Reporting</span><span class="chip">SOP Compilation</span><span class="chip">Technical Writing</span><span class="chip">Copywriting</span><span class="chip">QBRs</span><span class="chip">Meeting Minutes</span><span class="chip">Compliance Audits</span><span class="chip">Brand Decks & Pitches</span><span class="chip">KYC</span><span class="chip">AML</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Tools</h3>
+          <div class="chips">
+            <span class="chip">Asana</span><span class="chip">Atlassian</span><span class="chip">ClickUp</span><span class="chip">Outlook</span><span class="chip">Word</span><span class="chip">Excel</span><span class="chip">PowerPoint</span><span class="chip">Navision</span><span class="chip">QuickBooks</span><span class="chip">Tableau</span><span class="chip">Power BI</span><span class="chip">Salesforce</span><span class="chip">Salsify</span><span class="chip">SAP</span><span class="chip">SQL</span><span class="chip">Python</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <div class="chips">
+            <span class="chip">English (Fluent)</span><span class="chip">French Creole (Fluent)</span><span class="chip">Japanese (Business)</span><span class="chip">Spanish (Conversational)</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Certifications</h3>
+          <div class="chips">
+            <span class="chip">Certified Lean Six Sigma Green Belt (CSSGB) · ASQ · May 2025</span><span class="chip">Project Management Professional (PMP) · PMI · Jan 2027 (Projected)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 · CONTACT -->
+    <section class="stripe" data-index="5" role="button" tabindex="0" aria-expanded="false" aria-label="Contact">
+      <span class="stripe-label"><span class="num">06</span> Contact</span>
+      <div class="stripe-content" onclick="event.stopPropagation()">
+        <p class="kicker">Contact</p>
+        <h2>Let's get started.</h2>
+        <p>Open to operations, product, and process-improvement roles and collaborations. The fastest way to reach me is by email.</p>
+        <div class="contact-links">
+          <a href="mailto:dautruby@gmail.com">dautruby@gmail.com</a>
+          <a href="https://www.linkedin.com/in/ruby-d-profile/" target="_blank" rel="noopener">LinkedIn</a>
+		  <a href="https://github.com/NameUser5/" target="_blank" rel="noopener">Github</a>
+          <a href="https://blinq.me/tuMFrhx9cMge?bs=db/" target="_blank" rel="noopener">Business Card</a>
+		  <a href="https://cash.app/$AreFinancial/" target="_blank" rel="noopener">CashApp</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+<script>
+  const stripes = Array.from(document.querySelectorAll('.stripe'));
+
+  function activate(target) {
+    stripes.forEach(s => {
+      const isActive = s === target;
+      s.classList.toggle('active', isActive);
+      s.setAttribute('aria-expanded', String(isActive));
+      if (isActive) s.querySelector('.stripe-content').scrollTop = 0;
+    });
+  }
+
+  stripes.forEach(s => {
+    s.addEventListener('click', () => activate(s));
+    s.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        activate(s);
+      }
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+        const i = stripes.indexOf(s);
+        stripes[(i + 1) % stripes.length].focus();
+      }
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+        const i = stripes.indexOf(s);
+        stripes[(i - 1 + stripes.length) % stripes.length].focus();
+      }
+    });
+  });
+
+  // ===== Hidden page: open after ~~~~~~~~~ =====
+  const secretAvatar = document.getElementById('secretAvatar');
+  const accessMessage = document.getElementById('accessMessage');
+  const hiddenPageUrl = 'https://rubydaut.com/hidden-page.html';
+  const clickWindowMs = 500;
+  const messageVisibleMs = 4500;
+
+  let avatarClickCount = 0;
+  let avatarClickTimer;
+  let accessMessageTimer;
+
+  function showAvatarMessage(messageHtml) {
+    accessMessage.innerHTML = messageHtml;
+    clearTimeout(accessMessageTimer);
+    accessMessage.classList.add('is-visible');
+
+    accessMessageTimer = setTimeout(() => {
+      accessMessage.classList.remove('is-visible');
+    }, messageVisibleMs);
+  }
+
+  secretAvatar.addEventListener('click', () => {
+    avatarClickCount += 1;
+    clearTimeout(avatarClickTimer);
+
+    // Event click count
+    avatarClickTimer = setTimeout(() => {
+      avatarClickCount = 0;
+    }, clickWindowMs);
+
+    if (avatarClickCount === 1) {
+      showAvatarMessage('Hi! <em>Enchanté!</em>');
+    } else if (avatarClickCount === 2) {
+      showAvatarMessage("I'm spellbound, truly!");
+    } else if (avatarClickCount === 3) {
+      avatarClickCount = 0;
+      clearTimeout(avatarClickTimer);
+
+      // To reduce popup blocking.
+      const openedTab = window.open(hiddenPageUrl, '_blank');
+
+      if (openedTab) {
+        openedTab.opener = null;
+        showAvatarMessage("Access granted. Third time's the charm. :)");
+      } else {
+        showAvatarMessage("Third time's the charm. Please allow pop-ups to continue.");
+      }
+    }
+  });
+
+</script>
+</body>
+</html>
